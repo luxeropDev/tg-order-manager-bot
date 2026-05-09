@@ -1,0 +1,6 @@
+aiogram==3.7.0
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+pydantic-settings==2.3.4
+psycopg2-binary==2.9.9
